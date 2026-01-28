@@ -12,6 +12,7 @@ Route::prefix('{locale}')
     ->group(function () {
 
     // ... (all other application routes)
+    Route::view('/', 'apartments.index')->name('home');
 
     // --- Become a Driver Route ---
     Route::middleware('auth')->group(function() {
